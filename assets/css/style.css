@@ -110,6 +110,11 @@ img{width:100%;height:auto;object-fit:contain}
 .article-body h3{font-size:19px;font-weight:800;margin:26px 0 10px;color:var(--ink-2)}
 .article-body p{font-size:15px;line-height:1.95;color:var(--muted);margin:0 0 14px}
 .article-body p:first-child{margin-top:0}
+.data-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 12px}
+.data-cell{background:#f4f8ff;border:1px solid #dce9ff;border-radius:12px;padding:18px 12px;text-align:center}
+.data-cell b{display:block;font-size:26px;line-height:1.2;color:var(--blue-deep);font-weight:900}
+.data-cell span{display:block;text-indent:0!important;font-size:12.5px;line-height:1.6;color:var(--muted);margin-top:8px}
+.article-body .data-strip+h2{margin-top:18px}
 .case-body h3,.case-body p{text-align:left}
 /* 卡片内文字统一居中，取消段首缩进 */
 .card h3,.card p,.service-detail h3,.service-detail p,
@@ -205,6 +210,9 @@ img{width:100%;height:auto;object-fit:contain}
  .hero-trust{gap:18px}.topbar span{font-size:11px}
  .hero-art{height:300px}.hero-emblem{width:220px;height:220px}
  .article-body h2{font-size:21px}
+ .data-strip{grid-template-columns:1fr;gap:8px}
+ .data-cell{padding:12px}
+ .data-cell b{font-size:22px}
  .page-hero h1{font-size:27px}
  .page-hero .lead{font-size:13.5px}
 }
