@@ -115,6 +115,8 @@ img{width:100%;height:auto;object-fit:contain}
 .data-cell b{display:block;font-size:26px;line-height:1.2;color:var(--blue-deep);font-weight:900}
 .data-cell span{display:block;text-indent:0!important;font-size:12.5px;line-height:1.6;color:var(--muted);margin-top:8px}
 .article-body .data-strip+h2{margin-top:18px}
+.article-figure{margin:18px 0 26px;text-align:center}
+.article-figure img{width:100%;height:auto;object-fit:contain;border-radius:12px;box-shadow:0 8px 22px rgba(15,60,150,.10)}
 .case-body h3,.case-body p{text-align:left}
 /* 卡片内文字统一居中，取消段首缩进 */
 .card h3,.card p,.service-detail h3,.service-detail p,

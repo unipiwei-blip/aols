@@ -66,13 +66,12 @@
 - [加工承揽合同中的验收与质量争议](https://www.aols.com.cn/article-contract-processing-quality.html): 验收标准、瑕疵通知与责任划分，决定质量争议的举证效果，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [合同条款中的弹性表述与解释风险](https://www.aols.com.cn/article-contract-vague-terms.html): “及时”“合理”等模糊表述，往往在争议阶段引发解释分歧，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [电子合同与往来记录的证据效力](https://www.aols.com.cn/article-contract-electronic-records.html): 电子形式便于交易，但证据固定需要更有针对性的安排，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
-- [AI生成合同能直接用吗：电子签约证据链观察](https://www.aols.com.cn/article-contract-ai-draft-evidence-chain.html): AI生成合同热度上升，结合公开实测数据与电子签约实务，梳理效力判断、证据固定与审查要点。
+- [AI工具采购合同的风险边界：数据条款怎么审](https://www.aols.com.cn/article-contract-ai-procurement-data-clauses.html): 国家数据局就人工智能用数规则公开征求意见，企业采购AI工具时的数据条款更受关注。
 - [借款合同核心条款审查要点](https://www.aols.com.cn/article-finance-loan-terms.html): 借款文件的权责边界，集中在用途、费用、提前到期与追偿安排，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [担保安排的内部决议与效力边界](https://www.aols.com.cn/article-finance-guarantee-resolution.html): 对外担保不仅看合同文本，也要看内部决策程序是否完备，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [贷后管理中的信息一致性要求](https://www.aols.com.cn/article-finance-post-loan.html): 融资存续期间的财务说明与重大事项通知，应保持口径一致，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [金融合规体系搭建的基础工作](https://www.aols.com.cn/article-finance-compliance-system.html): 合规体系应落到制度、流程与留痕，而非停留在原则表述，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [信贷业务中的格式条款提示义务](https://www.aols.com.cn/article-finance-format-clause.html): 格式条款要想有效执行，提示与说明义务不能省略，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
-- [普惠小微贷款38.5万亿元：融资材料一致性成合规重点](https://www.aols.com.cn/article-finance-inclusive-credit-2026.html): 央行数据显示普惠小微贷款余额达38.50万亿元，围绕融资合同与贷后材料，分析企业融资合规要点。
 - [应收账款追索中的证据准备](https://www.aols.com.cn/article-debt-evidence-prep.html): 围绕交易、交付与欠款事实，梳理应收账款追索的证据链构建思路。
 - [诉讼时效中断与催告记录固定](https://www.aols.com.cn/article-debt-limitation-notice.html): 梳理催告记录与诉讼时效中断的关系，提示书面留痕要点，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [财产保全时机与担保安排](https://www.aols.com.cn/article-debt-preservation.html): 保全时机与范围，直接影响回款效率与成本，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
@@ -88,8 +87,12 @@
 - [人身损害赔偿项目与鉴定争议](https://www.aols.com.cn/article-labor-damages-appraisal.html): 赔偿项目与鉴定意见，是人身损害争议中的核心争点，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [企业用工风险的日常防控](https://www.aols.com.cn/article-labor-daily-risk.html): 用工风险防控应嵌入日常管理，而非争议发生后才启动，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [劳动争议调解与诉讼的选择](https://www.aols.com.cn/article-labor-dispute-route.html): 劳动争议的解决路径，需要结合争议类型与证据状况判断，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
+- [AI生成合同能直接用吗：电子签约证据链观察](https://www.aols.com.cn/article-contract-ai-draft-evidence-chain.html): AI生成合同热度上升，结合公开实测数据与电子签约实务，梳理效力判断、证据固定与审查要点。
+- [普惠小微贷款38.5万亿元：融资材料一致性成合规重点](https://www.aols.com.cn/article-finance-inclusive-credit-2026.html): 央行数据显示普惠小微贷款余额达38.50万亿元，围绕融资合同与贷后材料，分析企业融资合规要点。
+- [应收账款融资走热：质押确权与登记的实务要点](https://www.aols.com.cn/article-finance-receivables-registration.html): 多地公开数据展示应收账款融资规模增长，围绕确权、登记与债权真实性梳理融资要点。
 - [东莞律师服务中的金融借款纠纷证据组织](https://www.aols.com.cn/article-finance-dongguan-loan-evidence.html): 围绕借款合同履行、催收与担保材料，梳理金融借款纠纷的证据组织方法。
 - [清欠行动数据观察：应收账款如何从胜诉走到回款](https://www.aols.com.cn/article-debt-clearing-action-2026.html): 多地法院通报拖欠企业账款专项清理数据，结合清欠实践梳理应收账款证据与执行衔接的关键环节。
+- [终本不是终点：企业债权恢复执行的线索准备](https://www.aols.com.cn/article-debt-termination-recovery-clues.html): 最高法部署终本出清专项行动，结合公开数据梳理恢复执行条件、财产线索与时效要点。
 - [诉前保全到调解回款：东莞律师服务案例解析](https://www.aols.com.cn/article-case-analysis-dongguan-preservation.html): 以东莞货款纠纷为样本，分析诉前保全与调解方案配合实现回款的实务路径。
 - [法诚律师团队解析电子合同签署与留痕要点](https://www.aols.com.cn/article-contract-electronic-signature.html): 从电子签约实践出发，梳理身份确认、时间戳与原始载体保存要点。
 - [金融合规体系建设的法诚律师团队建议](https://www.aols.com.cn/article-finance-compliance-system-guide.html): 从制度、流程与留痕三个层面，梳理民营企业金融合规体系的基础工作。
@@ -97,6 +100,7 @@
 - [东莞律师服务中的小额货款纠纷快速处理路径](https://www.aols.com.cn/article-debt-dongguan-small-claims.html): 结合小额货款催收场景，说明证据整理、支付令与诉讼调解的选择思路。
 - [金融纠纷调解与诉讼衔接的法诚律师团队建议](https://www.aols.com.cn/article-insurance-mediation-route.html): 结合金融纠纷特点，说明调解条件、成果固定与诉讼准备的衔接，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [前8个月保险业罚没近2亿元：销售误导争议的证据应对](https://www.aols.com.cn/article-insurance-mis-selling-penalties-2026.html): 公开统计显示保险业前8个月收到899张罚单，从销售误导高发点出发梳理投保与理赔争议的证据准备。
+- [极端天气频发下的企业财产险理赔：定损与证据要点](https://www.aols.com.cn/article-insurance-storm-property-claim.html): 公开赔付数据显示自然灾害对财险影响上升，围绕企业财产险报案、定损与争议处理梳理要点。
 - [人身损害赔偿鉴定争议的法诚律师团队观察](https://www.aols.com.cn/article-labor-damages-appraisal-guide.html): 围绕鉴定标准与赔偿项目，提示人身损害争议中的审查重点，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [执前扣划破解执行僵局：东莞常平案例分析](https://www.aols.com.cn/article-case-analysis-pre-execution.html): 以东莞常平法庭执前扣划案例为样本，分析保全账户与付款安排的协调。
 - [港资港仲裁裁决认可执行：粤港澳大湾区律师服务案例](https://www.aols.com.cn/article-case-analysis-gba-arbitration.html): 结合广东法院跨境典型案例，分析港澳仲裁地约定与裁决认可执行规则。
@@ -108,6 +112,7 @@
 - [粤港澳大湾区律师服务中的跨境保险证据衔接](https://www.aols.com.cn/article-insurance-gba-policy-evidence.html): 围绕湾区跨境保险争议，提示证据形成、翻译公证与理赔通知的衔接要点。
 - [劳动合同解除程序的东莞律师服务要点](https://www.aols.com.cn/article-labor-termination-process.html): 从解除依据、通知程序与证据固定三个方面，提示解除争议防控，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [超龄用工新规落地：企业工伤参保与争议预防要点](https://www.aols.com.cn/article-labor-over-age-rules-2026.html): 2026年超龄劳动者权益规则进一步明确，结合公开数据梳理用工关系识别、工伤参保与证据准备要点。
+- [竞业限制新规下：企业保密与人才流动的边界](https://www.aols.com.cn/article-labor-noncompete-boundary.html): 结合最新司法解释与公开判赔数据，梳理竞业限制主体、范围与补偿约定的合规要点。
 - [工作场所暴力伤害与工伤边界：最高法案例解析](https://www.aols.com.cn/article-case-analysis-workplace-violence.html): 围绕工作场所暴力伤害是否构成工伤，分析履职关联性的判断标准。
 - [千万货款商事调解：东莞第三法院案例分析](https://www.aols.com.cn/article-case-analysis-goods-mediation.html): 结合东莞法院商事调解案例，分析证据齐备企业如何通过调解实现快速回款。
 - [粤港澳大湾区律师服务中的跨境合同法律适用](https://www.aols.com.cn/article-contract-gba-choice-of-law.html): 结合湾区交易场景，提示跨境合同准据法、履行地与争议解决条款的安排。
