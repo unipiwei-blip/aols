@@ -62,6 +62,8 @@
 
 ## 专业分享文章（zh-CN）
 
+- [借新还旧中的保证人责任：东莞律师谈金融合规与银行信贷风险](https://www.aols.com.cn/article-finance-loan-rollover-guarantee.html): 结合民法典担保制度解释第16条与公开判例，解析借新还旧中担保人变更对责任认定的影响，提示银行与企业留存告知证据的合规要点。
+- [债务加入与保证的边界：东莞律师解析民商事纠纷责任认定](https://www.aols.com.cn/article-case-joinder-guarantee.html): 以东莞市第一人民法院公开的债务加入、一般保证案例为样本，结合民法典第552条与担保制度解释第36条，梳理承诺文件的性质识别与举证要点。
 - [合同相对方主体资格与签约权限审查](https://www.aols.com.cn/article-contract-subject-authority.html): 签约前的主体与权限核对，是控制合同风险的第一道关口，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [买卖合同货款拖欠的证据链构建](https://www.aols.com.cn/article-contract-payment-evidence.html): 围绕交易、交付与欠款事实，形成相互印证的证据组合，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
 - [加工承揽合同中的验收与质量争议](https://www.aols.com.cn/article-contract-processing-quality.html): 验收标准、瑕疵通知与责任划分，决定质量争议的举证效果，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。

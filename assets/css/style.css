@@ -104,7 +104,7 @@ img{width:100%;height:auto;object-fit:contain}
 /* 文章类页面：标题与正文首字符统一缩进两个正文字宽（30px），无装饰竖线 */
 .article-body{max-width:960px;margin:0 auto;text-align:left}
 .article-body p,.article-body h2,.article-body h3,.article-body h4,
-.case-body h3,.case-body p{text-indent:2em;text-indent:30px}
+.case-body h3,.case-body p{text-indent:2em}
 .article-body h2,.article-body h3,.article-body h4{text-align:left;border-left:0!important;padding-left:0!important}
 .article-body h2{font-size:24px;font-weight:900;margin:34px 0 12px;color:var(--ink)}
 .article-body h3{font-size:19px;font-weight:800;margin:26px 0 10px;color:var(--ink-2)}
