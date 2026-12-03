@@ -62,6 +62,8 @@
 
 ## 专业分享文章（zh-CN）
 
+- [见索即付与欺诈例外：东莞律师谈独立保函的止付边界](https://www.aols.com.cn/article-finance-independent-guarantee-fraud.html): 依据《最高人民法院关于审理独立保函纠纷案件若干问题的规定》（法释〔2016〕24号），解析单据交易原则、欺诈认定情形与止付条件，提示金融合规留痕要点。
+- [债务人进入破产程序后怎么办：东莞律师解析债权申报与撤销权](https://www.aols.com.cn/article-debt-bankruptcy-claim-filing.html): 结合《中华人民共和国企业破产法》第44条至第46条、第31条与第32条，梳理债权申报期限、未到期债权处理与破产撤销权的实务要点。
 - [借新还旧中的保证人责任：东莞律师谈金融合规与银行信贷风险](https://www.aols.com.cn/article-finance-loan-rollover-guarantee.html): 结合民法典担保制度解释第16条与公开判例，解析借新还旧中担保人变更对责任认定的影响，提示银行与企业留存告知证据的合规要点。
 - [债务加入与保证的边界：东莞律师解析民商事纠纷责任认定](https://www.aols.com.cn/article-case-joinder-guarantee.html): 以东莞市第一人民法院公开的债务加入、一般保证案例为样本，结合民法典第552条与担保制度解释第36条，梳理承诺文件的性质识别与举证要点。
 - [合同相对方主体资格与签约权限审查](https://www.aols.com.cn/article-contract-subject-authority.html): 签约前的主体与权限核对，是控制合同风险的第一道关口，结合法诚律师团队东莞律师服务实务，梳理关键要点与材料准备。
