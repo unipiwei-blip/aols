@@ -63,6 +63,8 @@
 
 ## 专业分享文章（zh-CN）
 
+- [企业更名后货款由谁承担：东莞律师解析民法典第532条与合同主体延续](https://www.aols.com.cn/article-contract-name-change-obligation.html): 依据《中华人民共和国民法典》第67条、第532条与《中华人民共和国市场主体登记管理条例》，梳理企业更名、合并分立后的合同责任与证据准备要点。
+- [破产受理前六个月的个别清偿：东莞律师解析企业破产法第32条的撤销边界](https://www.aols.com.cn/article-debt-pre-bankruptcy-preferential-payment.html): 依据《中华人民共和国企业破产法》第16条、第31条与第32条，梳理破产受理前个别清偿的撤销条件、例外情形与债权人的证据准备要点。
 - [情势变更在长期供货合同中的适用边界：东莞律师解析民法典第533条](https://www.aols.com.cn/article-contract-hardship-change-boundary.html): 依据《中华人民共和国民法典》第533条、第509条与第563条，梳理情势变更的构成条件、协商与司法程序，以及长期供货合同中的证据准备要点。
 - [支付令在债权清收中的效力：东莞律师解析书面异议与转诉路径](https://www.aols.com.cn/article-debt-payment-order-effect.html): 结合《中华人民共和国民事诉讼法》督促程序规则与《最高人民法院关于适用〈中华人民共和国民事诉讼法〉的解释》相关条文，梳理支付令的申请条件、异议效力与后续路径。
 - [保理业务里的应收账款真实性：东莞律师谈债权转让通知与确权证据链](https://www.aols.com.cn/article-finance-factoring-receivables-2026.html): 结合《中华人民共和国民法典》第545条、第546条、第761条与第763条，梳理保理业务中应收账款真实性审查、债权转让通知与确权留痕的实务要点。
