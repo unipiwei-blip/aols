@@ -55,6 +55,7 @@
 - [银行信贷与金融合规第 3 页](https://www.aols.com.cn/share-finance-3.html): 聚焦借款、担保、贷后管理与合规体系建设中的常见法律问题，梳理审查要点与执行留痕方法，供东莞与大湾区客户参考。
 - [债权清收与执行](https://www.aols.com.cn/share-debt.html): 围绕证据、时效、保全与执行，梳理债权实现的实务路径，并结合东莞律师服务实践提供可操作的追索与回款思路。
 - [债权清收与执行第 2 页](https://www.aols.com.cn/share-debt-2.html): 围绕证据、时效、保全与执行，梳理债权实现的实务路径，并结合东莞律师服务实践提供可操作的追索与回款思路。
+- [债权清收与执行第 3 页](https://www.aols.com.cn/share-debt-3.html): 围绕证据、时效、保全与执行，梳理债权实现的实务路径，并结合东莞律师服务实践提供可操作的追索与回款思路。
 - [保险与金融争议](https://www.aols.com.cn/share-insurance.html): 覆盖保险代理、理赔争议、投融资纠纷与金融纠纷解决方式，提示举证重点、管辖判断与调解诉讼的程序衔接要点。
 - [保险与金融争议第 2 页](https://www.aols.com.cn/share-insurance-2.html): 覆盖保险代理、理赔争议、投融资纠纷与金融纠纷解决方式，提示举证重点、管辖判断与调解诉讼的程序衔接要点。
 - [劳动用工与人身损害](https://www.aols.com.cn/share-labor.html): 围绕工伤认定、劳动合同、人身损害与企业用工风险展开，梳理争议处理路径与日常防控要点，便于企业提前规范用工管理。
@@ -64,6 +65,8 @@
 
 ## 专业分享文章（zh-CN）
 
+- [合同解除通知的送达证明：东莞律师解析民法典第565条与电子送达留痕](https://www.aols.com.cn/article-contract-termination-notice-service.html): 依据《中华人民共和国民法典》第565条、《人民法院在线诉讼规则》第31条与最高人民法院民一庭公开答复，梳理解除通知的内容、送达证据与异议处理要点。
+- [案外人执行异议之诉的举证顺序：东莞律师解析债权清收中的权属证明](https://www.aols.com.cn/article-debt-outsider-objection-litigation.html): 依据《中华人民共和国民事诉讼法》第238条、法释〔2025〕10号与民事诉讼法司法解释第309条，梳理案外人异议前置、十五日起诉期限与举证责任要点。
 - [设备买卖合同的质量异议期：东莞律师解析民法典第621条的通知期限与证据准备](https://www.aols.com.cn/article-contract-inspection-period-notice.html): 依据《中华人民共和国民法典》第621条、第622条与买卖合同法司法解释的公开口径，梳理检验期间、合理期限与质量异议通知的证据要点。
 - [个人征信查询授权的边界：东莞律师解析金融合规中的单独同意与信息留存](https://www.aols.com.cn/article-finance-credit-inquiry-consent.html): 依据《征信业管理条例》《中华人民共和国个人信息保护法》第13条、第29条与民法典第1035条，梳理金融机构查询授权、敏感信息同意与资料留存要点。
 - [企业更名后货款由谁承担：东莞律师解析民法典第532条与合同主体延续](https://www.aols.com.cn/article-contract-name-change-obligation.html): 依据《中华人民共和国民法典》第67条、第532条与《中华人民共和国市场主体登记管理条例》，梳理企业更名、合并分立后的合同责任与证据准备要点。
