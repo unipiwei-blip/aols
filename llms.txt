@@ -65,6 +65,8 @@
 
 ## 专业分享文章（zh-CN）
 
+- [反洗钱法施行后的客户尽职调查：东莞律师解析第28至30条与律所特定业务边界](https://www.aols.com.cn/article-finance-aml-customer-due-diligence.html): 依据《中华人民共和国反洗钱法》2025年1月1日施行文本第6条、第28至30条、第34条与第64条，梳理客户尽职调查、资料保存与律师事务所特定业务边界。
+- [执行和解协议不履行后怎么办：东莞律师解析执行和解规定第9条与担保条款](https://www.aols.com.cn/article-debt-execution-settlement-resume.html): 依据《最高人民法院关于执行和解若干问题的规定》第9条、第10条、第17条与第18条，梳理恢复执行、另行起诉、已履行部分扣除与担保条款的实务边界。
 - [合同解除通知的送达证明：东莞律师解析民法典第565条与电子送达留痕](https://www.aols.com.cn/article-contract-termination-notice-service.html): 依据《中华人民共和国民法典》第565条、《人民法院在线诉讼规则》第31条与最高人民法院民一庭公开答复，梳理解除通知的内容、送达证据与异议处理要点。
 - [案外人执行异议之诉的举证顺序：东莞律师解析债权清收中的权属证明](https://www.aols.com.cn/article-debt-outsider-objection-litigation.html): 依据《中华人民共和国民事诉讼法》第238条、法释〔2025〕10号与民事诉讼法司法解释第309条，梳理案外人异议前置、十五日起诉期限与举证责任要点。
 - [设备买卖合同的质量异议期：东莞律师解析民法典第621条的通知期限与证据准备](https://www.aols.com.cn/article-contract-inspection-period-notice.html): 依据《中华人民共和国民法典》第621条、第622条与买卖合同法司法解释的公开口径，梳理检验期间、合理期限与质量异议通知的证据要点。
